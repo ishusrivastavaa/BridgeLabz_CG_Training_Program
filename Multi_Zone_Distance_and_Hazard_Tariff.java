@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Problem2 {
+public class Multi_Zone_Distance_and_Hazard_Tariff {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
@@ -53,6 +53,6 @@ public class Problem2 {
         System.out.printf("Hazard Escort Fee : Rs %.2f%n", hazardFee);
         System.out.printf("Priority Total    : Rs %.2f%n", total);
 
-        sc.close();
+        
     }
 }

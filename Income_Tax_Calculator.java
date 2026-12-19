@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Problem1 {
+public class Income_Tax_Calculator {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
@@ -29,6 +29,6 @@ public class Problem1 {
         System.out.printf("Total Tax      : Rs %.2f%n", totalTax);
         System.out.printf("Net Take-Home  : Rs %.2f%n", netIncome);
 
-        sc.close();
+        
     }
 }

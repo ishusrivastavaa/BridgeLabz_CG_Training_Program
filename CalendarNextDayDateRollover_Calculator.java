@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Problem3 {
+public class  CalendarNextDayDateRollover_Calculator{
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
